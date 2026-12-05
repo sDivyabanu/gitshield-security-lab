@@ -1,0 +1,17 @@
+# Lab fixture (case 5): an unsafe workflow. It is INERT: it only triggers for
+# pull requests targeting a branch that does not exist, and the job is
+# disabled with `if: false`.
+name: release-unsafe
+on:
+  pull_request_target:
+    branches: [lab-branch-that-never-exists]
+permissions: write-all
+jobs:
+  release:
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - run: echo "Releasing ${{ github.event.pull_request.title }}"

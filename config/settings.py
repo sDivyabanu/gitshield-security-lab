@@ -4,5 +4,5 @@ The value below is a random string in GitHub's token format. It was never
 issued by GitHub, does not pass GitHub's checksum, and grants no access.
 """
 
-GITHUB_TOKEN = "ghp_YaftTpSZBQjyCRQ9Ps8zXQ0COa86SpffrGmJ"
+GITHUB_TOKEN = "REMOVED-BY-GITSHIELD-rotate-and-load-from-secret-store"
 API_BASE = "https://example.invalid/api"

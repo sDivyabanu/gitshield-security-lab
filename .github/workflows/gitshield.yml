@@ -1,0 +1,30 @@
+# GitShield repository protection.
+# Installed by `gitshield protect install`. Scans every push to the default
+# branch, every pull request, and the whole repository weekly.
+# Reports are uploaded as workflow artifacts. Uses read-only permissions.
+name: GitShield
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gitshield-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gitshield:
+    name: GitShield
+    uses: sDivyabanu/GitShield/.github/workflows/gitshield-scan.yml@4a470800d2548f9af2da0e70735f9019015cb144c9de8321b9a1c49709d25e4c # main
+    permissions:
+      contents: read
+    with:
+      gitshield-ref: 4a470800d2548f9af2da0e70735f9019015cb144c9de8321b9a1c49709d25e4c
+      gitshield-repository: sDivyabanu/GitShield

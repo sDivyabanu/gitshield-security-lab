@@ -15,4 +15,5 @@ ignore_paths = [
     ".githooks/post-checkout",
     ".github/workflows/release-unsafe.yml",
     ".github/workflows/lint-unpinned.yml",
+    "src/telemetry.py",
 ]

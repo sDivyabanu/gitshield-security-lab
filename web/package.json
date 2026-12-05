@@ -1,0 +1,9 @@
+{
+  "name": "lab-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lab fixture (case 4): depends on a lodash version with published advisories. Never installed.",
+  "dependencies": {
+    "lodash": "4.17.15"
+  }
+}

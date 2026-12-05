@@ -22,9 +22,9 @@ concurrency:
 jobs:
   gitshield:
     name: GitShield
-    uses: sDivyabanu/GitShield/.github/workflows/gitshield-scan.yml@4a470800d2548f9af2da0e70735f9019015cb144c9de8321b9a1c49709d25e4c # main
+    uses: sDivyabanu/GitShield/.github/workflows/gitshield-scan.yml@283c215b1495c13f6c67735bb91e6cba7219c6397297f6fc7302581e3ac64107 # fix/gitleaks-isolation (PR #11)
     permissions:
       contents: read
     with:
-      gitshield-ref: 4a470800d2548f9af2da0e70735f9019015cb144c9de8321b9a1c49709d25e4c
+      gitshield-ref: 283c215b1495c13f6c67735bb91e6cba7219c6397297f6fc7302581e3ac64107
       gitshield-repository: sDivyabanu/GitShield

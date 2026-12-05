@@ -1,0 +1,3 @@
+title = "lab scenario 5c: deliberately invalid gitleaks configuration"
+[[rules]
+id = broken

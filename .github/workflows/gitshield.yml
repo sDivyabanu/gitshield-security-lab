@@ -28,3 +28,4 @@ jobs:
     with:
       gitshield-ref: 4a470800d2548f9af2da0e70735f9019015cb144c9de8321b9a1c49709d25e4c
       gitshield-repository: sDivyabanu/GitShield
+      fail-on-incomplete: true

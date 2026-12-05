@@ -1,0 +1,18 @@
+# Baseline for the workflow tests: the planted lab fixtures (cases 1-9) are
+# already measured by `gitshield inspect repository`. They are ignored here,
+# one file at a time, so that each new commit or pull request is judged on
+# its own changes. New issues anywhere else are still reported.
+fail_on = "high"
+min_confidence = "high"
+ignore_paths = [
+    "config/settings.py",
+    "scripts/bootstrap.sh",
+    "scripts/bootstrap.ps1",
+    "scripts/decode_banner.py",
+    "tools/sync_profile.js",
+    "tools/installer/package.json",
+    "web/package-lock.json",
+    ".githooks/post-checkout",
+    ".github/workflows/release-unsafe.yml",
+    ".github/workflows/lint-unpinned.yml",
+]
